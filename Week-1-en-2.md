@@ -2,8 +2,8 @@ Zie document: Project 8 Backend 01 Oriëntatie
 
 # Takenlijst
 Gedaan door: Anisha, Moied en Tim
-[In Github kun je Kanban boards aanmaken, een soort Trello Boards. Je vindt dit bovenaan in het menu onder Projects. Er is een board aangemaakt met als naam Takenlijst. Zet hierin de takenlijst die je vorige week gemaakt hebt. Iedere taak moet kort zijn (binnen een paar uur te realiseren) en gekoppeld worden aan 1 persoon. 
-Vermeld hieronder of dat gebeurd is en hoe dat ging]
+
+https://github.com/Project-8-8AMO12/8AMO1_Groep5/projects/1
 
 # Actoren en rechten
 Gedaan door: Anisha, Moied en Tim
@@ -21,8 +21,11 @@ Wij hebben gezamelijk een oefen-repository aangemaakt. Het ging goed, want alles
 
 # Desktop App
 Gedaan door: Anisha, Moied en Tim
-[Kies als groep een desktop app die jullie willen gebruiken (github desktop, gitkraken et cetera). Vermeld hier welke je gekozen hebben en waarom]
+
+Wij hebben gekozen voor de Github Desktop app. De reden waarom wij die hebben gekozen is, omdat wij het een fijne en overzichtelijk app vinden.
+
 
 # Laravel Repo
 Gedaan door: Tim
-[Een persoon maakt een nieuwe Laravel 5.8 app aan en voeg dat toe aan deze repo. Zorg dat je deze met Git toevoegt (kan via een Git Desktop App, Command Line of PHPStorm). Vermeld hieronder hoe je het aan Git toegevoegd hebt.]
+
+Eerst is het mapje van de repository gecloned, waar vervolgens een laravel installatie is ingegooid van 5.8. Daarna is het gepushed naar de master branch waar iedereen het kon zien en clonen voor zichzelf. Dit is gepushed met de hulp van phpstorm.
