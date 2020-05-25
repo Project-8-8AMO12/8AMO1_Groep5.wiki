@@ -10,10 +10,8 @@ Gedaan door: Anisha, Moied en Tim
 
 **Actoren:**	**Rechten:**
 
-1. Admin	* Mag alles aanpassingen aan de website
-        	* Mag dingen toevoegen en verwijderen van de webiste
-2. Author 	* Mag kleine aanpassingen maken aan de webiste
-        	* En minder dingen worden weergegeven van de database
+1. Admin	* Mag alles aanpassingen aan de website * Mag dingen toevoegen en verwijderen van de webiste
+2. Author 	* Mag kleine aanpassingen maken aan de webiste * En minder dingen worden weergegeven van de database
 3. User		* Mag alleen de website bezoeken
 
 
