@@ -8,11 +8,9 @@ Vermeld hieronder of dat gebeurd is en hoe dat ging]
 # Actoren en rechten
 Gedaan door: Anisha, Moied en Tim
 
-**Actoren:**	**Rechten:**
-
-1. Admin	* Mag alles aanpassingen aan de website * Mag dingen toevoegen en verwijderen van de webiste
-2. Author 	* Mag kleine aanpassingen maken aan de webiste * En minder dingen worden weergegeven van de database
-3. User		* Mag alleen de website bezoeken
+1. De admin van het website mag alles aanpassen. Verder mag het ook zowel als dingen toevoegen als verwijderen van de website. 
+2. De author mag kleinere aanpassingen maken aan de website, en minder dingen worden weergegeven van de database.
+3. De user mag alleen de website bezoeken.
 
 
 
