@@ -24,5 +24,6 @@ Ik heb gewerkt aan wiki, door iedereen om input te vragen en het daarna te verwe
 
 **Wat ga je vandaag doen?**
 Week 3 invullen van de wiki, onze stand-up documenteren, en als ik er aan toe kom een taak kiezen van de takenlijst.
+
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ik verwacht geen obstakels, maar kom ik ze wel tegen dan kan ik dat kwijt bij mijn teamleden. 
