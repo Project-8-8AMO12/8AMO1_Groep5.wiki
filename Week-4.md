@@ -7,16 +7,16 @@
 
 
 # Anisha
-**Wat heb je sinds de vorige stand-up gedaan?** 
+**Wat heb je sinds de vorige stand-up gedaan?** Ik heb alles gedocumenteerd en ben ik verder gegaan met een issue van add pages.
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Vandaag ga ik verder met de issue van add pages.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht een aantal obstakels maar bij die obstakels kan mijn team helpen.
 
 
-# Naam3
-**Wat heb je sinds de vorige stand-up gedaan?**
+# Moied
+**Wat heb je sinds de vorige stand-up gedaan?** Ik ben bezig geweest met de issue van de aanpasbare navigatie menu.  
 
-**Wat ga je vandaag doen?**
+**Wat ga je vandaag doen?** Vandaag Ga ik verder met het aanpasbare navigatie menu om het te maken.
 
-**Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+**Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht hier problemen bij maar mijn team zou daarbij kunnen helpen
