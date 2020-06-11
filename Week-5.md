@@ -34,25 +34,32 @@ Ik verwacht zeker obstakels en problemen, maar Tim kan helpen in het ondersteune
 
 # Donderdag
 
-## Naam1
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik ben bezig geweest met Github actions uitzoeken, verder mijn leamleden in de goeie richting geduwd.
 
 **Wat ga je vandaag doen?**
+Verder met ondersteuning geven als het nodig is, en me bezig houden met Github
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen problemen en obstakels.
 
-
-## Naam2 
+## Moied
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik ben verder gegaan aan de navigatie pagina.
 
 **Wat ga je vandaag doen?**
+Mijn laptop wordt op dit moment gerepareerd, dus ik kan jammer genoeg niks doen aan de navigatie pagina. Maar ik kan altijd nog tutorials kijken op youtube, en wel kennis op doen als mijn laptop weer te gebruiken is.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht obstakels misschien dingen die ik ontduidelijk vind als ik tutorials kijk, maar tim kan mij daarin helpen.
 
-
-## Naam3
+## Anisha
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb een begin gemaakt aan de navigatie pagina. 
 
 **Wat ga je vandaag doen?**
+Verder werken aan de navigatie pagina, en tutorials kijken als ik ergens vastloop.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja ik verwacht problemen, maar tim kan daarmee helpen.
