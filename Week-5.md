@@ -56,10 +56,10 @@ Ik verwacht obstakels misschien dingen die ik ontduidelijk vind als ik tutorials
 
 ## Anisha
 **Wat heb je sinds de vorige stand-up gedaan?**
-Ik heb een begin gemaakt aan de navigatie pagina. 
+Ik heb een begin gemaakt aan de pages pagina. 
 
 **Wat ga je vandaag doen?**
-Verder werken aan de navigatie pagina, en tutorials kijken als ik ergens vastloop.
+Verder werken aan de pages pagina, en tutorials kijken als ik ergens vastloop.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
 Ja ik verwacht problemen, maar tim kan daarmee helpen.
