@@ -1,9 +1,9 @@
 # Maandag
 
 ## Tim de Kok
-**Wat heb je sinds de vorige stand-up gedaan?**Anisha veel ondersteuning gegeven. Kon moied niet helpen omdat hij geen laptoip heeft.
+**Wat heb je sinds de vorige stand-up gedaan?** Anisha veel ondersteuning gegeven. Kon moied niet helpen omdat hij geen laptoip heeft.
 
-**Wat ga je vandaag doen?**eerste deel was ik er niet op het moment dat ik terug ben ga ik anisha ondersteuning geven aan anisha en moied.
+**Wat ga je vandaag doen?** eerste deel was ik er niet op het moment dat ik terug ben ga ik anisha ondersteuning geven aan anisha en moied.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels.
 
