@@ -1,9 +1,9 @@
 # Maandag
 
 ## Tim
-**Wat heb je sinds de vorige stand-up gedaan?** Anisha veel ondersteuning gegeven. Kon moied niet helpen omdat hij geen laptop heeft.
+**Wat heb je sinds de vorige stand-up gedaan?** Anisha veel ondersteuning gegeven. Kon Moied niet helpen omdat hij geen laptop heeft.
 
-**Wat ga je vandaag doen?** eerste deel was ik er niet op het moment dat ik terug ben ga ik anisha ondersteuning geven aan anisha en moied.
+**Wat ga je vandaag doen?** eerste deel was ik er niet op het moment dat ik terug ben ga ik Anisha ondersteuning geven aan Anisha en Moied.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?** Ik verwacht geen obstakels.
 
@@ -28,23 +28,32 @@ Verder met de add pages pagina, en kijken hoe ver ik kom.
 Ja die verwacht ik wel, maar ik weet dat Tim mij kan helpen met de problemen oplossen.
 # Donderdag
 
-## Naam
+## Tim
 **Wat heb je sinds de vorige stand-up gedaan?**
+Vorige stand-up heb ik Anisha veel ondersteuning gegeven.
 
 **Wat ga je vandaag doen?**
+Ik ga vandaag een taak overnemen van Moied, en daar aan werken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ik verwacht geen obstakels of problemen.
 
-## Naam
+## Moied
 **Wat heb je sinds de vorige stand-up gedaan?**
+Ik heb tutorials gekeken, en mijn kennis ontwikkeld.
 
 **Wat ga je vandaag doen?**
+Werken aan de presentatie die wij volgende week moeten geven.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja ik verwacht misschien wel problemen, maar Tim kan daarmee helpen.
 
-## Naam
+## Anisha
 **Wat heb je sinds de vorige stand-up gedaan?**
+Een stuk back-end gedaan van de add pages pagina, met de hulp van Tim.
 
 **Wat ga je vandaag doen?**
+De add pages pagina hopelijk afmaken.
 
 **Verwacht obstakels/problemen zie je? Kan het team je helpen?**
+Ja ik verwacht ze wel, maar daar kan Tim mij mee helpen.
